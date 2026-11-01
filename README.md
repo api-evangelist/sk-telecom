@@ -1,4 +1,4 @@
-# SK Telecom (sk-telecom)
+# SK Telecom
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,73 +64,165 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SK Telecom Co., Ltd. is South Korea's largest mobile network operator and the telecom arm of SK Group, headquartered at SK T-Tower in Jung-gu, Seoul. It runs the country's largest 5G and LTE network, sells fixed broadband and IPTV through subsidiary SK Broadband, and has repositioned itself as an "AI company" around its A.X sovereign Korean LLM family, the NUGU voice assistant, and the A. (A dot) assistant.
+SK Telecom Co., Ltd. is South Korea's largest mobile network operator, headquartered at SK T-Tower in Jung-gu, Seoul, and the telecom arm of SK Group. It runs the country's largest 5G and LTE network, sells fixed broadband and IPTV through subsidiary SK Broadband, operates the T world retail and care channel, and has repositioned itself as an "AI company" around its A.X sovereign Korean LLM family, the NUGU voice assistant, and the A. (A dot) assistant. Its position in the telecom value chain is that of a facilities-based incumbent carrier: it owns the radio access network, spectrum, SIM base, and identity rails that the rest of the Korean digital economy authenticates against. Its API posture is split in an unusual way. SK Telecom does run a genuine, self-serve public developer portal — SK open API at openapi.sk.com, operated by SK Telecom Co., Ltd. — but what it publishes there is AI, big-data and mobility product APIs (speech synthesis, face recognition, congestion and floating-population analytics, video analysis), not network APIs. The legacy T developers subdomains developer.sktelecom.com and developers.sktelecom.com both resolve in DNS to 211.188.149.18 and refuse connections on port 443 — a dead developer programme with dangling hostnames. On the network-API side SK Telecom is a named CAMARA participant and appears in the CAMARA landscape as an operator, has an organisation page in GSMA's Open Gateway directory, signed a domestic MoU with KT and LG Uplus in October 2024 to standardise six network APIs through Korea's TTA, endorsed the Bridge Alliance API Exchange, and signed an MoU with Aduna through subsidiary SK telink in September 2025 — but no CAMARA endpoint (Number Verification, SIM Swap, KYC Match, Quality on Demand) is callable from any SK Telecom-operated developer portal. Developers who want SK Telecom network capability reach it through aggregators — Bridge Alliance BAEx on Singtel's Paragon platform, surfaced through Nokia's Network as Code developer portal, or Aduna — not from SK Telecom directly.
 
-SK Telecom is one of the few mobile network operators that actually runs a real, self-serve public developer portal — but it is not a network-API portal. **SK open API** at [openapi.sk.com](https://openapi.sk.com/) is operated by SK Telecom Co., Ltd., has open registration, a live AWS-fronted gateway at `https://apis.openapi.sk.com/`, and a public catalog of 26 products. What it publishes is AI, big-data and mobility APIs — speech synthesis, face recognition, congestion and floating-population analytics derived from mobile-network signalling, video analysis, road-event alerting. There is no Number Verification, no SIM Swap, no device location, no QoD, no carrier billing, no SMS and no IoT connectivity-management API on it.
+**Areas:** Telecommunications · South Korea · Mobile Network Operator · Network APIs · CAMARA · Open Gateway · 5G · Identity Verification · SIM Swap · Artificial Intelligence · Location · Big Data
 
-The legacy "T developers" programme is dead. `developer.sktelecom.com` and `developers.sktelecom.com` both still resolve in DNS to `211.188.149.18` and refuse connections on port 443. `api.sktelecom.com` and `opengateway.sktelecom.com` do not answer at all.
+## SK Telecom on APIs.io
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/sk-telecom/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/sk-telecom/refs/heads/main/apis.yml)
+Everything profiled for SK Telecom is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sk-telecom/](https://apis.io/providers/sk-telecom/)** — or go straight to one of the APIs or properties below.
 
-## CAMARA posture
+### APIs (32)
 
-SK Telecom is a **listed CAMARA participant** (two named representatives in the CAMARA Governance participant roster; listed in the CAMARA landscape under Operation / Operators; present in SimSwap, NumberVerification and OTPValidation sync-call minutes) and GSMA maintains an Open Gateway organisation page for it. It has three commercial arrangements to bring network APIs to market:
+- [SK Telecom Geovision Floating Population API](https://apis.io/apis/sk-telecom/sk-telecom-geovision-api/) — Geovision is SK Telecom's flagship big-data API service, estimating floating population (footfall) from mobile network signalling. Documented on the SK open…
+- [SK Telecom Puzzle Subway Congestion API](https://apis.io/apis/sk-telecom/sk-telecom-puzzle-subway-congestion-api/) — Congestion data for every station and train on Seoul metropolitan subway lines 1 through 9 and the Shinbundang Line, including a station metadata/search…
+- [SK Telecom Puzzle Domestic Travel API](https://apis.io/apis/sk-telecom/sk-telecom-puzzle-travel-api/) — Domestic travel analytics — traveller volume by destination, in-region dwell time, and traveller characteristics (gender, age band, companion type).…
+- [SK Telecom Puzzle Restaurant API](https://apis.io/apis/sk-telecom/sk-telecom-puzzle-restaurant-api/) — Restaurant rankings and analysis derived from call-volume statistics on SK Telecom's network. Documented on the SK open API portal; no downloadable OpenAPI…
+- [SK Telecom Puzzle Academy API](https://apis.io/apis/sk-telecom/sk-telecom-puzzle-academy-api/) — Private academy (hagwon) rankings and analysis derived from call-volume statistics on SK Telecom's network. Documented on the SK open API portal; no…
+- [Passkey by SK Telecom API](https://apis.io/apis/sk-telecom/sk-telecom-passkey-api/) — SK Telecom's passwordless passkey authentication system for third-party services. The product page links an integration guide at…
+- [SK Telecom T ID Login API](https://apis.io/apis/sk-telecom/sk-telecom-t-id-api/) — T ID is SK Telecom's federated identity service, the single sign-on used across SK Telecom and SK affiliate services with roughly 15 million registered…
+- [NUGU Developers](https://apis.io/apis/sk-telecom/sk-telecom-nugu-developers/) — Developer centre for NUGU, SK Telecom's Korean-language voice assistant platform, where third parties build and publish NUGU "plays". The portal is a…
+- [SK Telecom QRNG](https://apis.io/apis/sk-telecom/sk-telecom-qrng-api/) — Quantum random number generation security chip and solution from SK Telecom, listed in the Authentication/Security category of the SK open API portal.…
+- [SK Telecom Apartment API](https://apis.io/apis/sk-telecom/sk-telecom-apartment-api/) — The Apartment API from SK Telecom — 1 operation(s) for apartment.
+- [SK Telecom Area Info API](https://apis.io/apis/sk-telecom/sk-telecom-area-info-api/) — The Area Info API from SK Telecom — 1 operation(s) for area info.
+- [SK Telecom Company API](https://apis.io/apis/sk-telecom/sk-telecom-company-api/) — The Company API from SK Telecom — 4 operation(s) for company.
+- [SK Telecom Congestion API](https://apis.io/apis/sk-telecom/sk-telecom-congestion-api/) — The Congestion API from SK Telecom — 6 operation(s) for congestion.
+- [SK Telecom Detect API](https://apis.io/apis/sk-telecom/sk-telecom-detect-api/) — The Detect API from SK Telecom — 1 operation(s) for detect.
+- [SK Telecom Device API](https://apis.io/apis/sk-telecom/sk-telecom-device-api/) — The Device API from SK Telecom — 2 operation(s) for device.
+- [SK Telecom Face API](https://apis.io/apis/sk-telecom/sk-telecom-face-api/) — The Face API from SK Telecom — 2 operation(s) for face.
+- [SK Telecom Golf Swing Analyzer API](https://apis.io/apis/sk-telecom/sk-telecom-golf-swing-analyzer-api/) — The Golf Swing Analyzer API from SK Telecom — 3 operation(s) for golf swing analyzer.
+- [SK Telecom Group API](https://apis.io/apis/sk-telecom/sk-telecom-group-api/) — The Group API from SK Telecom — 2 operation(s) for group.
+- [SK Telecom Landmark API](https://apis.io/apis/sk-telecom/sk-telecom-landmark-api/) — The Landmark API from SK Telecom — 1 operation(s) for landmark.
+- [SK Telecom License Plate Recognizer API](https://apis.io/apis/sk-telecom/sk-telecom-license-plate-recognizer-api/) — The License Plate Recognizer API from SK Telecom — 1 operation(s) for license plate recognizer.
+- [SK Telecom Life style API](https://apis.io/apis/sk-telecom/sk-telecom-life-style-api/) — The Life style API from SK Telecom — 1 operation(s) for life style.
+- [SK Telecom Message API](https://apis.io/apis/sk-telecom/sk-telecom-message-api/) — The Message API from SK Telecom — 1 operation(s) for message.
+- [SK Telecom Place API](https://apis.io/apis/sk-telecom/sk-telecom-place-api/) — The Place API from SK Telecom — 2 operation(s) for place.
+- [SK Telecom Pose Estimation API](https://apis.io/apis/sk-telecom/sk-telecom-pose-estimation-api/) — The Pose Estimation API from SK Telecom — 3 operation(s) for pose estimation.
+- [SK Telecom Recognize API](https://apis.io/apis/sk-telecom/sk-telecom-recognize-api/) — The Recognize API from SK Telecom — 1 operation(s) for recognize.
+- [SK Telecom Resident API](https://apis.io/apis/sk-telecom/sk-telecom-resident-api/) — The Resident API from SK Telecom — 3 operation(s) for resident.
+- [SK Telecom Segmentation API](https://apis.io/apis/sk-telecom/sk-telecom-segmentation-api/) — The Segmentation API from SK Telecom — 1 operation(s) for segmentation.
+- [SK Telecom Statistics API](https://apis.io/apis/sk-telecom/sk-telecom-statistics-api/) — The Statistics API from SK Telecom — 3 operation(s) for statistics.
+- [SK Telecom Subject API](https://apis.io/apis/sk-telecom/sk-telecom-subject-api/) — The Subject API from SK Telecom — 2 operation(s) for subject.
+- [SK Telecom Tts API](https://apis.io/apis/sk-telecom/sk-telecom-tts-api/) — The Tts API from SK Telecom — 1 operation(s) for tts.
+- [SK Telecom Visit API](https://apis.io/apis/sk-telecom/sk-telecom-visit-api/) — The Visit API from SK Telecom — 7 operation(s) for visit.
+- [SK Telecom Voice API](https://apis.io/apis/sk-telecom/sk-telecom-voice-api/) — The Voice API from SK Telecom — 1 operation(s) for voice.
 
-- **TTA three-operator MoU** (28 Oct 2024) — SK Telecom, KT and LG Uplus agreed to standardise six common network APIs for Korea through the Telecommunications Technology Association: five identity / mobile-financial-security APIs including Number Verification and SIM Swap, plus Quality on Demand.
-- **Bridge Alliance API Exchange (BAEx)** — SK Telecom is one of 13 endorsing operators of the CAMARA-aligned APAC exchange running on Singtel's Paragon platform, surfaced to developers through Nokia's Network as Code portal.
-- **Aduna / SK telink MoU** (8 Sep 2025) — a strategic commercial partnership prioritising Number Verification, SIM Swap and KYC.
+### Published properties
 
-**Not one CAMARA endpoint is callable from anything SK Telecom operates.** All three of the above are commitments, standardisation items or aggregator listings — a press release is not an implementation. Developers who want SK Telecom network capability reach it through Bridge Alliance or Aduna, not through SK Telecom.
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-No TM Forum Open API conformance certification was found. No public NEF/SCEF, network-slicing or edge/MEC API is documented. CIBA does not appear anywhere in SK Telecom's public surface.
+#### MCP servers (1)
 
-## Auth
+Model Context Protocol servers that expose the API to agents.
 
-API key in an `appKey` request header (the Puzzle APIs use lowercase `appkey`), issued from the SK open API dashboard. The gateway is AWS API Gateway and returns HTTP 401 `UnauthorizedException` without a key. No OAuth2/OIDC discovery document is served on `openapi.sk.com` (HTTP 404) or `developers.t-id.co.kr` (returns the SPA shell).
+- [Five live MCP endpoints on the SK Telecom documentation hubs (ReadMe-provided, tools/list auth-gated); no MCP server for the SK open API gateway itself](https://apis.io/servers/sk-telecom/five-live-mcp-endpoints-on-the-sk-telecom-documentation-hubs-readme-provided-tools-list-auth-gated-no-mcp-server-for-the-sk-open-api-gateway-itself/)
 
-## Harvested API definitions
+#### Agentic access (1)
 
-Six real OpenAPI 3.1.0 documents, saved verbatim in [`openapi/`](openapi/). SK Telecom publishes no "Download OpenAPI" button; the definitions live in ReadMe projects (`*-skopenapi.readme.io`) and are downloadable anonymously from the ReadMe API registry. Provenance for each is recorded in [`review.yml`](review.yml).
+Which operations an agent can call, which act, and which need a human in the loop.
 
-| API | Paths | Server |
-| --- | --- | --- |
-| A.X TTS | 3 | `https://apis.openapi.sk.com/axtts` |
-| A. facecan (NUGU facecan) | 9 | `https://apis.openapi.sk.com/nugufacecan` |
-| Puzzle Place Congestion | 16 | `https://apis.openapi.sk.com/puzzle/place` |
-| Puzzle Residence | 5 | `https://apis.openapi.sk.com/puzzle/residence` |
-| META | 7 | `https://apis.openapi.sk.com/sigmeta` |
-| OVS | 10 | `https://apis.openapi.sk.com/api/ovs` |
+- [Sk Telecom Agentic Access](https://apis.io/agentic-access/sk-telecom/sk-telecom-agentic-access/)
 
-TMAP (32 paths) and Urbanbase (8 paths) are also served from SK Telecom's gateway with real OpenAPI, but belong to TMAP Mobility Co., Ltd. and Urbanbase Inc. respectively and are not attributed to SK Telecom here.
+#### Collections (6)
 
-## Tags
+Postman and Open Collection request collections.
 
-- Telecommunications
-- South Korea
-- Mobile Network Operator
-- Network APIs
-- CAMARA
-- Open Gateway
-- 5G
-- Identity Verification
-- SIM Swap
-- Artificial Intelligence
-- Location
-- Big Data
+- [A.X tts](https://apis.io/collections/sk-telecom/open-sk-telecom-ax-tts/)
+- [NUGU facecan](https://apis.io/collections/sk-telecom/open-sk-telecom-facecan/)
+- [META](https://apis.io/collections/sk-telecom/open-sk-telecom-meta/)
+- [OVS](https://apis.io/collections/sk-telecom/open-sk-telecom-ovs/)
+- [장소 혼잡도](https://apis.io/collections/sk-telecom/open-sk-telecom-puzzle-place-congestion/)
+- [주거 생활](https://apis.io/collections/sk-telecom/open-sk-telecom-puzzle-residence/)
 
-## Timestamps
+#### Overlays (6)
 
-- **Created:** 2026-07-25
-- **Modified:** 2026-07-25
+OpenAPI overlays, including conversational phrasing for each operation.
 
-## Links
+- [Sk Telecom Ax Tts Overlay](https://apis.io/overlays/sk-telecom/sk-telecom-ax-tts-overlay/)
+- [Sk Telecom Facecan Overlay](https://apis.io/overlays/sk-telecom/sk-telecom-facecan-overlay/)
+- [Sk Telecom Meta Overlay](https://apis.io/overlays/sk-telecom/sk-telecom-meta-overlay/)
+- [Sk Telecom Ovs Overlay](https://apis.io/overlays/sk-telecom/sk-telecom-ovs-overlay/)
+- [Sk Telecom Puzzle Place Congestion Overlay](https://apis.io/overlays/sk-telecom/sk-telecom-puzzle-place-congestion-overlay/)
+- [Sk Telecom Puzzle Residence Overlay](https://apis.io/overlays/sk-telecom/sk-telecom-puzzle-residence-overlay/)
 
-- Website — https://www.sktelecom.com/
-- Developer portal (SK open API) — https://openapi.sk.com/
-- Sign up — https://openapi.sk.com/user/signUp
-- Newsroom — https://news.sktelecom.com/
-- Open source — https://sktelecom.github.io/en/ · https://github.com/sktelecom
-- Models — https://huggingface.co/skt
-- Partner programme (T Open API via Open2U) — https://open2u.sktelecom.com/web/WWO01N051X01.do
-- Enterprise — https://www.sktenterprise.com/
-- Support — skopenapi@sktelecom.com
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Sk Telecom Authentication](https://apis.io/security/sk-telecom/sk-telecom-authentication/)
+- [Sk Telecom Domain Security](https://apis.io/security/sk-telecom/sk-telecom-domain-security/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Sk Telecom Rate Limits](https://apis.io/rate-limits/sk-telecom/sk-telecom-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.sktelecom.com/)
+- [Documentation](https://openapi.sk.com/products/detail?linkMenuSeq=61)
+- [Sign up](https://openapi.sk.com/user/signUp)
+- [Support](https://openapi.sk.com/support/qna/qnaListView)
+- [Changelog](https://openapi.sk.com/support/notice/listView)
+- [Blog](https://news.sktelecom.com/)
+- [Terms of service](https://openapi.sk.com/stplat/usage/indexView)
+- [Privacy policy](https://privacy.sktelecom.com/view.do?ctg=policy&name=policy)
+- [GitHub](https://github.com/sktelecom)
+
+## API Evangelist rating
+
+**Kin Score 41.5** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 49.3 |
+| Contract governance | 4.5 |
+| Operational transparency | 26.3 |
+| Developer ergonomics | 56.5 |
+| Access clarity | 34.2 |
+
+**Agent readiness 43.4** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | verified |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | derived (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 24.2** — Telecommunications
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sk-telecom/](https://apis.io/providers/sk-telecom/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SK Telecom: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/sk-telecom/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
