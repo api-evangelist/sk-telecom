@@ -121,7 +121,43 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Sk Telecom Agentic Access](https://apis.io/agentic-access/sk-telecom/sk-telecom-agentic-access/)
+- [SK Telecom Agentic Access](https://apis.io/agentic-access/sk-telecom/sk-telecom-agentic-access/)
+
+#### JSON Schema (25)
+
+The data models the API reads and writes.
+
+- [Apt](https://apis.io/schemas/sk-telecom/sk-telecom-apt/)
+- [AptMoveStatMonthly](https://apis.io/schemas/sk-telecom/sk-telecom-apt-move-stat-monthly/)
+- [AptPoiRateStatMonthly](https://apis.io/schemas/sk-telecom/sk-telecom-apt-poi-rate-stat-monthly/)
+- [AptResidentDemoStatMonthly](https://apis.io/schemas/sk-telecom/sk-telecom-apt-resident-demo-stat-monthly/)
+- [AptResidentFeatureStatMonthly](https://apis.io/schemas/sk-telecom/sk-telecom-apt-resident-feature-stat-monthly/)
+- [AptSchoolStatMonthly](https://apis.io/schemas/sk-telecom/sk-telecom-apt-school-stat-monthly/)
+- [AptSubwayStationStatMonthly](https://apis.io/schemas/sk-telecom/sk-telecom-apt-subway-station-stat-monthly/)
+- [AptSubwayUseRateStatMonthly](https://apis.io/schemas/sk-telecom/sk-telecom-apt-subway-use-rate-stat-monthly/)
+- [AptWorkplaceStatMonthly](https://apis.io/schemas/sk-telecom/sk-telecom-apt-workplace-stat-monthly/)
+- [AptYpRateStatMonthly](https://apis.io/schemas/sk-telecom/sk-telecom-apt-yp-rate-stat-monthly/)
+- [Area](https://apis.io/schemas/sk-telecom/sk-telecom-area/)
+- [AreaBizCategory](https://apis.io/schemas/sk-telecom/sk-telecom-area-biz-category/)
+- [AreaCongestionRawHourly](https://apis.io/schemas/sk-telecom/sk-telecom-area-congestion-raw-hourly/)
+- [AreaCongestionRltm](https://apis.io/schemas/sk-telecom/sk-telecom-area-congestion-rltm/)
+- [AreaCongestionStatHourly](https://apis.io/schemas/sk-telecom/sk-telecom-area-congestion-stat-hourly/)
+- [AreaVisitorCountRawDaily](https://apis.io/schemas/sk-telecom/sk-telecom-area-visitor-count-raw-daily/)
+- [AreaVisitorDistance](https://apis.io/schemas/sk-telecom/sk-telecom-area-visitor-distance/)
+- [AreaVisitorSeg](https://apis.io/schemas/sk-telecom/sk-telecom-area-visitor-seg/)
+- [AreaVisitorType](https://apis.io/schemas/sk-telecom/sk-telecom-area-visitor-type/)
+- [Poi](https://apis.io/schemas/sk-telecom/sk-telecom-poi/)
+- [PoiCongestionRltm](https://apis.io/schemas/sk-telecom/sk-telecom-poi-congestion-rltm/)
+- [PoiCongestionStatHourly](https://apis.io/schemas/sk-telecom/sk-telecom-poi-congestion-stat-hourly/)
+- [PoiVisitorCountRawDaily](https://apis.io/schemas/sk-telecom/sk-telecom-poi-visitor-count-raw-daily/)
+- [PoiVisitorDistance](https://apis.io/schemas/sk-telecom/sk-telecom-poi-visitor-distance/)
+- [ResponseStatus](https://apis.io/schemas/sk-telecom/sk-telecom-response-status/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Sk Telecom Context](https://apis.io/jsonld/sk-telecom/sk-telecom-context/)
 
 #### Collections (6)
 
@@ -138,25 +174,31 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Sk Telecom Ax Tts Overlay](https://apis.io/overlays/sk-telecom/sk-telecom-ax-tts-overlay/)
-- [Sk Telecom Facecan Overlay](https://apis.io/overlays/sk-telecom/sk-telecom-facecan-overlay/)
-- [Sk Telecom Meta Overlay](https://apis.io/overlays/sk-telecom/sk-telecom-meta-overlay/)
-- [Sk Telecom Ovs Overlay](https://apis.io/overlays/sk-telecom/sk-telecom-ovs-overlay/)
-- [Sk Telecom Puzzle Place Congestion Overlay](https://apis.io/overlays/sk-telecom/sk-telecom-puzzle-place-congestion-overlay/)
-- [Sk Telecom Puzzle Residence Overlay](https://apis.io/overlays/sk-telecom/sk-telecom-puzzle-residence-overlay/)
+- [SK Telecom Ax Tts Overlay](https://apis.io/overlays/sk-telecom/sk-telecom-ax-tts-overlay/)
+- [SK Telecom Facecan Overlay](https://apis.io/overlays/sk-telecom/sk-telecom-facecan-overlay/)
+- [SK Telecom Meta Overlay](https://apis.io/overlays/sk-telecom/sk-telecom-meta-overlay/)
+- [SK Telecom Ovs Overlay](https://apis.io/overlays/sk-telecom/sk-telecom-ovs-overlay/)
+- [SK Telecom Puzzle Place Congestion Overlay](https://apis.io/overlays/sk-telecom/sk-telecom-puzzle-place-congestion-overlay/)
+- [SK Telecom Puzzle Residence Overlay](https://apis.io/overlays/sk-telecom/sk-telecom-puzzle-residence-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SK Telecom API Rules](https://apis.io/rules/sk-telecom/sk-telecom-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Sk Telecom Authentication](https://apis.io/security/sk-telecom/sk-telecom-authentication/)
-- [Sk Telecom Domain Security](https://apis.io/security/sk-telecom/sk-telecom-domain-security/)
+- [SK Telecom Authentication](https://apis.io/security/sk-telecom/sk-telecom-authentication/)
+- [SK Telecom Domain Security](https://apis.io/security/sk-telecom/sk-telecom-domain-security/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Sk Telecom Rate Limits](https://apis.io/rate-limits/sk-telecom/sk-telecom-rate-limits/)
+- [SK Telecom Rate Limits](https://apis.io/rate-limits/sk-telecom/sk-telecom-rate-limits/)
 
 ## Where to find this API
 
@@ -174,18 +216,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 41.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 45.4** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.7 |
-| Contract quality | 49.3 |
-| Contract governance | 4.5 |
-| Operational transparency | 26.3 |
-| Developer ergonomics | 56.5 |
-| Access clarity | 34.2 |
+| Contract quality | 55.7 |
+| Contract governance | 18.2 |
+| Operational transparency | 26.2 |
+| Developer ergonomics | 66.1 |
+| Access clarity | 31.9 |
 
-**Agent readiness 43.4** — agent-ready (gated down from agent-native)
+**Agent readiness 42.5** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -210,8 +252,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.2** — Telecommunications
+**Regulatory alignment 19.5** — Telecommunications
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sk-telecom/](https://apis.io/providers/sk-telecom/).
 
